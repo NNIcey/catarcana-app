@@ -1,0 +1,4 @@
+<web-view wx:if="{{h5Url}}" src="{{h5Url}}"></web-view>
+<view wx:else class="placeholder">
+  <text>请先在 miniprogram/app.js 的 globalData.h5BaseUrl 填写已部署的 https 地址。</text>
+</view>

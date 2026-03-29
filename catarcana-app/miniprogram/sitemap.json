@@ -1,0 +1,4 @@
+{
+  "desc": "观星喵 web-view 入口",
+  "rules": [{ "action": "allow", "page": "*" }]
+}

@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>NN-LAB · 薛高闹闹</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=JetBrains+Mono:wght@400;600;700&family=Press+Start+2P&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./me.css" />
+  </head>
+  <body class="lab">
+    <div class="lab-dots" aria-hidden="true"></div>
+
+    <header class="lab-top">
+      <div class="lab-brand">
+        <div class="lab-logo">
+          <span class="lab-logo__text">NN-LAB</span>
+          <span class="lab-logo__ver">V1.0</span>
+        </div>
+        <p class="lab-status">2024.08-PRESENT // XIAN_CHINA</p>
+      </div>
+      <div class="lab-util">
+        <time class="lab-clock mono" id="clock" datetime="">00:00:00</time>
+        <nav class="lab-nav" aria-label="主导航">
+          <button type="button" class="lab-nav__btn is-active" data-view="profile">个人简介</button>
+          <button type="button" class="lab-nav__btn" data-view="work">工作经历</button>
+          <button type="button" class="lab-nav__btn" data-view="portfolio">个人作品</button>
+          <button type="button" class="lab-nav__btn" data-view="docs">文档撰写</button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="lab-main">
+      <!-- 个人简介 -->
+      <section id="view-profile" class="lab-view is-active" aria-label="个人简介">
+        <p class="lab-watermark" aria-hidden="true">ART OF DISPLAY</p>
+
+        <div class="lab-hero">
+          <div class="lab-hero__top">
+            <div class="lab-hero__stack">
+              <span class="lab-pill">显示屏器件开发 · 荣耀</span>
+              <h1 class="lab-hero__name">薛高闹闹</h1>
+              <p class="lab-hero__quote mono">"Engineering is just another form of poetry."</p>
+              <p class="lab-contact">
+                <a href="mailto:xuegaonaonao@163.com">xuegaonaonao@163.com</a>
+                &nbsp;//&nbsp; 135-7235-5827 &nbsp;//&nbsp; 西安
+                &nbsp;//&nbsp;
+                <a href="./assets/docs/resume.pdf" download>RESUME.PDF</a>
+              </p>
+            </div>
+
+            <figure class="lab-portrait lab-portrait--hero" aria-label="毕业留影与学业成绩摘要">
+              <img
+                src="./assets/profile/graduation.png"
+                alt="薛高闹闹毕业留影，身着学位服"
+                width="600"
+                height="750"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption class="lab-portrait__meta mono">
+                <span class="lab-portrait__line">GRAD_SHOT // NUS</span>
+                <span class="lab-portrait__line">GPA 3.2 / 4.0 · NUS MSc</span>
+                <span class="lab-portrait__line">本科 HIT · 3.11 / 4.0</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="lab-cat-strip" aria-label="家有三只小猫">
+            <figure class="lab-kitty lab-kitty--a">
+              <span class="lab-kitty__tape">三胎宝妈</span>
+              <div class="lab-kitty__inner">
+                <img
+                  src="./assets/profile/cat-1.png"
+                  alt="小猫 老大：长毛虎斑白围脖"
+                  width="400"
+                  height="400"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+            </figure>
+            <figure class="lab-kitty lab-kitty--b">
+              <span class="lab-kitty__tape">三胎宝妈</span>
+              <div class="lab-kitty__inner">
+                <img
+                  src="./assets/profile/cat-2.png"
+                  alt="小猫 老二：俯视视角的三花"
+                  width="400"
+                  height="400"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+            </figure>
+            <figure class="lab-kitty lab-kitty--c">
+              <span class="lab-kitty__tape">三胎宝妈</span>
+              <div class="lab-kitty__inner">
+                <img
+                  src="./assets/profile/cat-3.png"
+                  alt="小猫 老三：长毛橘白趴姿"
+                  width="400"
+                  height="400"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+            </figure>
+          </div>
+
+          <div class="lab-edu-row">
+            <article class="lab-note lab-note--mint lab-note--paired lab-note--edu-col">
+              <span class="lab-note__tape" aria-hidden="true"></span>
+              <div class="lab-note__paired-inner">
+                <p class="lab-note__para">
+                  毕业于哈工大本、新国立硕；目前从事显示器件开发，具备扎实的技术背景和全流程产品落地经验。
+                </p>
+                <p class="lab-note__para">
+                  在产品方面，熟悉产品开发流程，具备需求分析、方案设计、项目管理、跨团队协同等能力，主导多个器件从选型到量产，同时对
+                  AI 产品有系统理解，熟悉 LLM 能力边界，能结合技术背景与用户视角输出产品方案。
+                </p>
+              </div>
+            </article>
+
+            <section class="lab-edu lab-edu--side" aria-label="教育背景">
+              <h2 class="lab-edu__title">EDU_LOG //</h2>
+              <div class="lab-edu__item">
+                <strong>新加坡国立大学（QS 8）</strong> · 设计与工程学院 · 材料科学与工程 · 硕士<br />
+                2023.08 — 2024.07
+                <p class="lab-edu__meta">GPA 3.2 / 4.0</p>
+              </div>
+              <div class="lab-edu__item">
+                <strong>哈尔滨工业大学</strong> · 材料科学与工程学院 · 材料成型及控制工程 · 学士<br />
+                2019.09 — 2023.06
+                <p class="lab-edu__meta">
+                  GPA 3.11 / 4.0 · 两次校级三等人民奖学金 · 2021–2022 哈尔滨工业大学优秀学生奖
+                </p>
+              </div>
+              <p class="lab-pub mono">
+                发表：Material Preference Analysis of Highly Thermally Conductive Flexible Substrates Based on Material
+                Ethics — Advances in Social Science, Education and Humanities Research (ISSN:2352-5398), 2022.05
+              </p>
+            </section>
+          </div>
+        </div>
+
+        <section class="lab-snaps" aria-label="生活与爱好">
+          <h2 class="lab-snaps__title mono">HOBBY_SNAPS //</h2>
+          <p class="lab-snaps__lead">
+            工作上跟屏幕和器件打交道；家里有三只猫（见上方便签），生活里靠<strong>古筝</strong>、<strong>徒步</strong>和<strong>绘画</strong>回血；也会收集
+            Chiikawa 毛绒——一边自嘲「厌世」，一边依然喜欢可爱的小东西。
+          </p>
+          <div class="lab-snaps__grid">
+            <figure class="lab-frame">
+              <img
+                src="./assets/profile/chiikawa.png"
+                alt="手持多款 Chiikawa 毛绒挂件合影"
+                width="800"
+                height="800"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption class="mono">CHIIKAWA_收藏 // 可爱即正义</figcaption>
+            </figure>
+            <figure class="lab-frame">
+              <img
+                src="./assets/profile/hiking.png"
+                alt="林间石径徒步，手持木枝的姿势"
+                width="800"
+                height="1000"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption class="mono">HIKE_LOG // 进山充电</figcaption>
+            </figure>
+            <figure class="lab-frame">
+              <img
+                src="./assets/profile/guzheng.png"
+                alt="身着汉服演奏古筝"
+                width="1000"
+                height="667"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption class="mono">GUZHENG_LIVE // 汉服演出</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="lab-stack" aria-label="技术栈与工具">
+          <h2 class="lab-stack__title mono">TECH STACK //</h2>
+          <ul class="lab-stack__list">
+            <li class="mono">GEMINI</li>
+            <li class="mono">CHATGPT</li>
+            <li class="mono">CURSOR</li>
+            <li class="mono">FIGMA</li>
+            <li class="mono">LOVABLE</li>
+            <li class="mono">OFFICE</li>
+            <li class="mono">ORIGIN</li>
+          </ul>
+        </section>
+      </section>
+
+      <!-- 工作经历 -->
+      <section id="view-work" class="lab-view" aria-label="工作经历" hidden>
+        <div class="lab-work-page">
+          <aside class="lab-awards" aria-label="获奖经历">
+            <h2 class="lab-awards__title mono">AWARDS_RAIL //</h2>
+            <ul class="lab-awards__list">
+              <li class="lab-awards__item">
+                <span class="lab-awards__icon" aria-hidden="true" title="奖牌">🥇</span>
+                <div class="lab-awards__body">
+                  <p class="lab-awards__name">产品线星耀个人奖</p>
+                  <p class="lab-awards__ctx mono">荣耀 Power · 2024.08—2025.01</p>
+                </div>
+              </li>
+              <li class="lab-awards__item">
+                <span class="lab-awards__icon" aria-hidden="true" title="奖杯">🏆</span>
+                <div class="lab-awards__body">
+                  <p class="lab-awards__name">总裁团队奖</p>
+                  <p class="lab-awards__ctx mono">荣耀终端 · 团队</p>
+                </div>
+              </li>
+              <li class="lab-awards__item">
+                <span class="lab-awards__icon" aria-hidden="true" title="奖杯">🏆</span>
+                <div class="lab-awards__body">
+                  <p class="lab-awards__name">产品线星耀团队奖</p>
+                  <p class="lab-awards__ctx mono">荣耀 X70 · 2025.01—2025.06</p>
+                </div>
+              </li>
+              <li class="lab-awards__item">
+                <span class="lab-awards__icon" aria-hidden="true" title="奖牌">🏅</span>
+                <div class="lab-awards__body">
+                  <p class="lab-awards__name">协作之星</p>
+                  <p class="lab-awards__ctx mono">荣耀 Power2 · 2025.06—2026.01</p>
+                </div>
+              </li>
+              <li class="lab-awards__item">
+                <span class="lab-awards__icon" aria-hidden="true" title="奖杯">🏆</span>
+                <div class="lab-awards__body">
+                  <p class="lab-awards__name">降成本团队奖</p>
+                  <p class="lab-awards__ctx mono">荣耀 Power2 · 2025.06—2026.01</p>
+                </div>
+              </li>
+            </ul>
+          </aside>
+          <article class="lab-card lab-card--log">
+          <span class="lab-sticker mono" aria-hidden="true">CAREER<br />JOURNEY</span>
+          <header class="lab-card__head mono">HONOR_LOGS.txt</header>
+          <div class="lab-timeline">
+            <div class="lab-timeline__item">
+              <span class="lab-timeline__dot" aria-hidden="true"></span>
+              <div class="lab-timeline__body">
+                <p class="mono lab-timeline__range">2024.08 — 至今</p>
+                <h3 class="lab-timeline__role">显示屏器件开发工程师 · 西安荣耀终端有限公司</h3>
+                <ul class="lab-timeline__bullets">
+                  <li>器件方案设计：显示模组技术选型与堆叠，统筹光学、触控、可靠性、整机耦合等指标，推动方案集成。</li>
+                  <li>新技术导入：主导新二/三级物料及新工艺评估导入，保障性能、可靠性与量产良率。</li>
+                  <li>项目管理：显示领域 X 角，推动模组从设计开发到量产交付全流程落地。</li>
+                  <li>跨领域协同：与结构、天线、射频、可靠性等团队解决复杂耦合问题，提升显示体验与产品竞争力。</li>
+                </ul>
+              </div>
+            </div>
+            <div class="lab-timeline__item">
+              <span class="lab-timeline__dot" aria-hidden="true"></span>
+              <div class="lab-timeline__body">
+                <p class="mono lab-timeline__range">2024.08 — 2025.01</p>
+                <h3 class="lab-timeline__role">荣耀 Power · 显示屏器件经理</h3>
+                <ul class="lab-timeline__bullets">
+                  <li>
+                    主导西安首个四曲形态产品；推进历史项目整机最小 LCD 仓间隙；OCA 应变仿真识别模印、碎亮点风险，设计阶段关闭约
+                    50% 风险点，试制迭代后 TR4A 前风险闭环。
+                  </li>
+                  <li>试制阶段提拉物料交付、主导关键问题攻关，推动关键特性交付，提前完成器件签样节点。</li>
+                </ul>
+              </div>
+            </div>
+            <div class="lab-timeline__item">
+              <span class="lab-timeline__dot" aria-hidden="true"></span>
+              <div class="lab-timeline__body">
+                <p class="mono lab-timeline__range">2025.01 — 2025.06</p>
+                <h3 class="lab-timeline__role">荣耀 X70 · 显示屏器件开发</h3>
+                <ul class="lab-timeline__bullets">
+                  <li>围绕烧屏、低灰阶、Mura 等体验问题，通过 EL 材料验证与竞品对标优化方案，追求窄黑边与显示效果。</li>
+                  <li>针对核心供应商批量产线问题，跨团队分析 Panel 结构、制程与应力，定位根因并推动解决。</li>
+                  <li>供应商交付管理：材料换型与验证流程优化，在多家供应商中率先完成器件签样，保障量产节奏。</li>
+                </ul>
+              </div>
+            </div>
+            <div class="lab-timeline__item">
+              <span class="lab-timeline__dot" aria-hidden="true"></span>
+              <div class="lab-timeline__body">
+                <p class="mono lab-timeline__range">2025.06 — 2026.01</p>
+                <h3 class="lab-timeline__role">荣耀 Power2 · 显示屏器件经理</h3>
+                <ul class="lab-timeline__bullets">
+                  <li>减薄减重与大电池架构下主导显示器件选型；引入超薄 CG/SCF、超薄 POL；0201 替代 0402 提升器件区空间利用率约 20%。</li>
+                  <li>联合天线与硬件解决 1:2 MUX 驱动带来的天线调制干扰，提出动态切换驱动等方案，平衡显示与通信。</li>
+                  <li>前置识别盖板减薄风险，打样验证与结构优化推动闭环，整体风险闭环率约 85%。</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <p class="lab-card__foot mono">"I am not a machine; I don't have to move at machine speed." — Lazy Manifesto</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- 个人作品：观星喵 -->
+      <section id="view-portfolio" class="lab-view" aria-label="个人作品" hidden>
+        <article class="lab-portal">
+          <div class="lab-portal__visual lab-portal__visual--cat">
+            <span class="mono lab-portal__tag">WEB // NETLIFY</span>
+            <span class="lab-portal__emoji" aria-hidden="true">🐱</span>
+          </div>
+          <div class="lab-portal__body">
+            <h2 class="lab-portal__title">观星喵</h2>
+            <p class="lab-portal__desc">
+              互动小站：塔罗与猫咪主题界面，本地可配合 DeepSeek 等配置使用。已部署在 Netlify，点击下方在新标签页打开。
+            </p>
+            <p class="lab-portal__url mono">sprightly-baklava-183ebf.netlify.app</p>
+            <a
+              class="lab-portal__cta mono"
+              href="https://sprightly-baklava-183ebf.netlify.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              OPEN_观星喵_
+            </a>
+          </div>
+        </article>
+        <p class="lab-docs-hint mono">硬件与显示相关项目履历见「工作经历」时间轴。</p>
+      </section>
+
+      <!-- 文档撰写 -->
+      <section id="view-docs" class="lab-view" aria-label="文档撰写" hidden>
+        <header class="lab-docs-head mono">DOCS_INDEX //</header>
+        <div class="lab-works">
+          <article class="lab-work">
+            <div class="lab-work__visual lab-work__visual--mint">
+              <span class="mono lab-work__tag">PDF // 行业调研</span>
+              <span class="lab-work__glyph" aria-hidden="true"></span>
+            </div>
+            <div class="lab-work__body">
+              <h2 class="lab-work__title">具身智能行业调研</h2>
+              <p class="lab-work__desc">
+                行业综述、产业链拆解、商业化与流程优化等；涵盖感知/决策/执行、VLA、仿真训练及落地路径分析。
+              </p>
+              <a class="lab-link mono" href="./assets/docs/hangye.pdf" download>OPEN_PDF_</a>
+            </div>
+          </article>
+          <article class="lab-work lab-work--alt">
+            <div class="lab-work__visual lab-work__visual--pink">
+              <span class="mono lab-work__tag">PDF // PRD</span>
+              <span class="lab-work__glyph lab-work__glyph--pen" aria-hidden="true"></span>
+            </div>
+            <div class="lab-work__body">
+              <h2 class="lab-work__title">个性化色彩 PRD</h2>
+              <p class="lab-work__desc">
+                开机引导建立个性化视觉档案；阅读/视频/系统等场景下的色温与亮度动态适配；OOBE、场景适配、灵动岛与验收要点等。
+              </p>
+              <a class="lab-link mono" href="./assets/docs/PRD1.pdf" download>OPEN_PDF_</a>
+            </div>
+          </article>
+        </div>
+        <p class="lab-docs-hint mono">PDF 位于 web/me/assets/docs/（hangye.pdf、PRD1.pdf）。</p>
+      </section>
+    </main>
+
+    <footer class="lab-foot">
+      <h2 class="lab-foot__title">GET IN TOUCH</h2>
+      <div class="lab-foot__row mono">
+        <a class="lab-foot__a" href="mailto:xuegaonaonao@163.com">xuegaonaonao@163.com</a>
+        <span class="lab-foot__sep" aria-hidden="true">//</span>
+        <span>135-7235-5827</span>
+      </div>
+      <p class="lab-foot__credit">DESIGNED FOR THE FUTURE OF DISPLAY // BUILT WITH AI</p>
+    </footer>
+
+    <div class="lab-fab" aria-hidden="true">
+      <span class="mono">▦</span>
+      <span class="mono">✦</span>
+    </div>
+
+    <script src="./me.js" defer></script>
+  </body>
+</html>

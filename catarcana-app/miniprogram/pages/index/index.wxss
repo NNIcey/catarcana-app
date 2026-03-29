@@ -1,0 +1,6 @@
+.placeholder {
+  padding: 48rpx;
+  font-size: 28rpx;
+  color: #6b5d4f;
+  line-height: 1.6;
+}

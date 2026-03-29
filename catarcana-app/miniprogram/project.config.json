@@ -1,0 +1,10 @@
+{
+  "miniprogramRoot": "./",
+  "compileType": "miniprogram",
+  "setting": {
+    "es6": true,
+    "minified": true
+  },
+  "appid": "touristappid",
+  "projectname": "catarcana-webview"
+}

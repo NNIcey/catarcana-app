@@ -1,0 +1,28 @@
+rules_version = '2';
+// 观星喵：Firestore 安全规则（手机号登录用户）
+// 在 Firebase 控制台 → Firestore → 规则 → 粘贴发布
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // 用户档案：仅本人读写
+    match /users/{userId} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+    }
+
+    // 社区帖子：登录可读；仅本人身份发帖；MVP 不允许修改/删除
+    match /posts/{postId} {
+      allow read: if request.auth != null;
+
+      allow create: if request.auth != null
+        && request.resource.data.userId == request.auth.uid
+        && request.resource.data.keys().hasAll(['userId', 'nickname', 'content', 'createdAt'])
+        && request.resource.data.userId is string
+        && request.resource.data.nickname is string
+        && request.resource.data.content is string
+        && request.resource.data.content.size() > 0
+        && request.resource.data.content.size() <= 5000;
+
+      allow update, delete: if false;
+    }
+  }
+}
